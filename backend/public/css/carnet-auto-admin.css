@@ -1,0 +1,110 @@
+/* Réparali / Studio Admin — Filament 5. Sans dépendance JS ni build Vite. */
+:root {
+    --ca-bg: #090f18;
+    --ca-side: #0d1420;
+    --ca-card: #141e2c;
+    --ca-card-soft: #192536;
+    --ca-line: rgba(142, 166, 187, .13);
+    --ca-text: #eff8fb;
+    --ca-muted: #91a5b8;
+    --ca-teal: #51e3cf;
+    --ca-indigo: #8194ff;
+}
+html.dark .fi-body,
+html.dark .fi-layout,
+html.dark .fi-main-ctn {background: var(--ca-bg)!important;}
+html.dark .fi-sidebar {
+    background: var(--ca-side)!important;
+    border-right: 1px solid var(--ca-line)!important;
+}
+html.dark .fi-topbar {
+    background: rgba(13,20,32,.9)!important;
+    border-bottom: 1px solid var(--ca-line)!important;
+    backdrop-filter: blur(18px);
+}
+html.dark .fi-sidebar-header {border-bottom:1px solid var(--ca-line)!important;}
+html.dark .fi-sidebar-nav {padding-top: 1.35rem;}
+html.dark .fi-sidebar-nav-groups {gap: 1.2rem;}
+html.dark .fi-sidebar-item-button {
+    border-radius: 10px!important;
+    transition: background .18s ease, color .18s ease;
+    padding-top:.67rem!important;
+    padding-bottom:.67rem!important;
+}
+html.dark .fi-sidebar-item-button:hover {background: rgba(85,224,207,.08)!important;}
+html.dark .fi-sidebar-item.fi-active > .fi-sidebar-item-button,
+html.dark .fi-sidebar-item-button[aria-current="page"] {
+    background: linear-gradient(90deg,rgba(81,227,207,.18),rgba(81,227,207,.06))!important;
+    box-shadow: inset 3px 0 0 #51e3cf;
+}
+html.dark .fi-sidebar-item.fi-active .fi-sidebar-item-label {color: #8dfbeb!important; font-weight: 700!important;}
+html.dark .fi-sidebar-group-label {color: #667f95!important; font-size:10px!important; font-weight:800!important; letter-spacing:.14em!important; text-transform:uppercase;}
+html.dark .fi-main {max-width:none!important; width:100%; padding-left:clamp(18px,3vw,46px)!important; padding-right:clamp(18px,3vw,46px)!important;}
+html.dark .fi-header-heading {font-size:clamp(1.5rem,2vw,2.1rem)!important; font-weight:800!important; letter-spacing:-.045em!important; color:var(--ca-text)!important;}
+html.dark .fi-header-subheading {color:var(--ca-muted)!important;}
+html.dark .fi-breadcrumbs {color:var(--ca-muted)!important;}
+html.dark .fi-ta-ctn,html.dark .fi-section,html.dark .fi-wi-chart,html.dark .fi-wi-stats-overview-stat {
+    border:1px solid var(--ca-line)!important;
+    border-radius:18px!important;
+    background:var(--ca-card)!important;
+    box-shadow:0 14px 32px rgba(0,0,0,.13)!important;
+}
+html.dark .fi-ta-header,html.dark .fi-ta-header-toolbar {background:transparent!important;}
+html.dark .fi-ta-table thead {background:rgba(255,255,255,.025)!important;}
+html.dark .fi-ta-table tbody tr:hover {background:rgba(81,227,207,.035)!important;}
+html.dark .fi-ta-table th {font-size:11px!important;letter-spacing:.025em!important;text-transform:uppercase;color:#8fa5b6!important;}
+html.dark .fi-ta-table td {border-color:rgba(142,166,187,.08)!important;}
+html.dark .fi-wi-stats-overview-stat {padding:1.3rem!important;transition:transform .18s ease, border-color .18s ease;}
+html.dark .fi-wi-stats-overview-stat:hover {transform:translateY(-2px); border-color:rgba(81,227,207,.3)!important;}
+html.dark .fi-wi-stats-overview-stat-value {font-weight:800!important; font-size:clamp(1.6rem,2.1vw,2.3rem)!important; letter-spacing:-.05em!important;}
+html.dark .fi-wi-stats-overview-stat-label {color:#a7bbca!important;font-weight:600!important;}
+html.dark .fi-input-wrp {border-radius:11px!important;}
+html.dark .fi-badge {border-radius:7px!important;}
+/* Hero accueil */
+.ca-hero {
+    position:relative;overflow:hidden;isolation:isolate;min-height:252px;
+    border-radius:22px;background:linear-gradient(112deg,#142d36 0%,#122432 52%,#17283b 100%);
+    border:1px solid rgba(108,243,221,.24);box-shadow:0 18px 48px rgba(0,0,0,.18);
+    display:flex;align-items:center;justify-content:space-between;padding:clamp(23px,4vw,45px);gap:20px;
+}
+.ca-hero::before {content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 79% 18%,rgba(81,227,207,.16),transparent 30%),linear-gradient(90deg,rgba(8,16,28,.15),transparent 55%)}
+.ca-hero__content {max-width:650px;position:relative;z-index:2;}
+.ca-eyebrow {display:flex;align-items:center;gap:10px;color:#8dfbea;font-size:10px;font-weight:800;letter-spacing:.14em;}
+.ca-live-dot {width:8px;height:8px;border-radius:100%;background:#55ebd2;box-shadow:0 0 0 4px rgba(85,235,210,.13);}
+.ca-eyebrow__divider {color:#597a85;}
+.ca-hero h2 {font-size:clamp(27px,3.4vw,43px)!important;line-height:1.12!important;color:#f5fdff;font-weight:800!important;letter-spacing:-.055em;margin:20px 0 13px!important;}
+.ca-hero__period {color:var(--ca-teal);}
+.ca-hero p {max-width:550px;color:#afc7d0;font-size:14px;line-height:1.75;margin:0;}
+.ca-hero__actions {display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:24px;}
+.ca-btn {display:inline-flex;align-items:center;gap:16px;padding:12px 16px;border-radius:10px;font-size:12px;font-weight:800;text-decoration:none;transition:transform .18s ease, background .18s ease;}
+.ca-btn:hover {transform:translateY(-2px);}
+.ca-btn--primary {background:#65ebd5;color:#09222b!important;box-shadow:0 8px 23px rgba(81,227,207,.15);}
+.ca-btn--primary:hover {background:#8dffe9;}
+.ca-btn--outline {border:1px solid #50727b;color:#e5fcfa!important;background:rgba(255,255,255,.035);}
+.ca-btn--outline:hover {background:rgba(255,255,255,.08);}
+.ca-hero__art {flex:0 1 370px;position:relative;align-self:stretch;display:flex;align-items:center;justify-content:center;}
+.ca-hero__art svg {width:min(100%,370px);height:auto;filter:drop-shadow(0 0 25px rgba(81,227,207,.08));}
+.ca-art-tag {position:absolute;bottom:0;right:8px;font-size:9px;color:#76a1a9;letter-spacing:.2em;font-weight:700;}
+/* Widget rendez-vous */
+.ca-feed {height:100%;min-height:315px;border:1px solid var(--ca-line);border-radius:18px;background:var(--ca-card);overflow:hidden;}
+.ca-feed__head {display:flex;justify-content:space-between;align-items:center;gap:10px;padding:21px 23px 18px;border-bottom:1px solid var(--ca-line);}
+.ca-label {font-size:9px!important;letter-spacing:.14em!important;color:#6f9caa!important;font-weight:800!important;margin-bottom:7px!important;}
+.ca-feed h3 {color:#f0fbff;font-size:16px;font-weight:800;letter-spacing:-.035em;}
+.ca-link {font-size:11px;font-weight:800;color:#63e9d8;text-decoration:none;white-space:nowrap;}
+.ca-feed__row {display:flex;align-items:center;gap:11px;padding:14px 22px;border-bottom:1px solid rgba(142,166,187,.07);}
+.ca-feed__row:last-child {border-bottom:0;}
+.ca-feed__icon {flex:0 0 36px;height:36px;border-radius:11px;display:flex;align-items:center;justify-content:center;color:#81f0e2;background:rgba(81,227,207,.1);font-weight:800;font-size:13px;}
+.ca-feed__info {min-width:0;flex:1;}
+.ca-feed__info strong {display:block;color:#e8f3f8;font-size:12px;font-weight:750;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.ca-feed__info span {display:block;margin-top:5px;font-size:10px;color:#819aac;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.ca-status {font-size:10px;border-radius:6px;padding:5px 7px;font-weight:750;white-space:nowrap;background:rgba(149,169,187,.12);color:#a9c0cf;}
+.ca-status--pending {background:rgba(246,191,75,.12);color:#efc16c;}
+.ca-status--accepted {background:rgba(81,227,207,.12);color:#62e8d5;}
+.ca-status--declined {background:rgba(248,113,113,.12);color:#fc9898;}
+.ca-feed__empty {min-height:225px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;padding:22px;text-align:center;}
+.ca-feed__empty-icon {width:51px;height:51px;display:grid;place-items:center;color:#67e3d1;border:1px solid #2a555b;background:#122e37;border-radius:16px;font-size:24px;margin-bottom:4px;}
+.ca-feed__empty strong {font-size:13px;color:#e9f4fa;}
+.ca-feed__empty p {font-size:11px;color:#7d95a8;max-width:240px;line-height:1.6;}
+@media(max-width:960px){.ca-hero__art{flex-basis:235px;opacity:.72}.ca-hero{min-height:220px;}}
+@media(max-width:700px){.ca-hero{padding:24px;min-height:300px}.ca-hero__art{position:absolute;right:-90px;top:15px;width:260px;opacity:.18}.ca-hero__content{max-width:100%}.ca-hero h2{font-size:32px}.ca-feed__head{padding:18px}.ca-feed__row{padding:12px 16px}.ca-status{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.ca-btn,.fi-wi-stats-overview-stat,.fi-sidebar-item-button{transition:none!important}}

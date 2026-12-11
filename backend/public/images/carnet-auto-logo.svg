@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="45" viewBox="0 0 236 45" role="img" aria-label="Réparali">
+<rect x="1" y="3" width="39" height="39" rx="11" fill="#16393e" stroke="#439b91" stroke-opacity=".55"/>
+<path d="M8 26l5-8h14l6 8v6h-4v-4H12v4H8z" fill="none" stroke="#61E8D5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="14" cy="29" r="2.6" fill="#61E8D5"/><circle cx="27" cy="29" r="2.6" fill="#61E8D5"/>
+<text x="50" y="21" fill="#EAF8FC" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="800" letter-spacing="-.4">RÉPARALI</text>
+<text x="51" y="36" fill="#69E8D7" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="800" letter-spacing="3.8">974 / STUDIO</text>
+</svg>
