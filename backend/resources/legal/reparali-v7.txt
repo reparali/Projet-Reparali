@@ -1,0 +1,34 @@
+CONDITIONS GÉNÉRALES D’UTILISATION — RÉPARALI
+Éditeur : {publisher}. Contact : {contact}.
+
+1. Objet et accès
+Réparali permet de consulter des professionnels, de gérer un carnet automobile et des échéances d’entretien. La consultation publique et l’assistance sont accessibles sans compte. Les fonctions personnelles nécessitent un compte. Le service de test est destiné aux personnes autorisées à participer au projet. Ne renseignez pas de données réelles non nécessaires dans cet environnement.
+
+2. Compte et sécurité
+L’utilisateur fournit des informations exactes, protège ses identifiants et signale tout usage non autorisé. La confirmation par e-mail est nécessaire lors d’une nouvelle connexion. Les informations d’un compte ne doivent pas être utilisées pour accéder à un autre compte. L’accès frauduleux, le harcèlement, la collecte abusive de données et les actions perturbant le service sont interdits.
+
+3. Carnet et entretiens
+Les données sont déclarées par l’utilisateur ou fournies par des sources identifiées. Il doit les vérifier et maintenir le kilométrage à jour. Les échéances sont des aides à la planification, non un diagnostic ni une garantie de sécurité. Consultez le carnet du constructeur et un professionnel en cas de doute. Une règle absente ou non applicable ne doit pas être interprétée comme une absence d’entretien nécessaire.
+
+4. Garages et assistance
+Les informations des professionnels peuvent changer. Le client confirme directement les horaires, tarifs et disponibilités. Une demande de rendez-vous n’est pas une confirmation. Réparali ne fournit pas de service de secours ou de remorquage. En cas de danger immédiat, suivez les consignes des autorités et appelez les secours. Les prestations sont effectuées sous la responsabilité du professionnel choisi.
+
+5. Offres et disponibilité
+Les offres et leurs conditions sont présentées avant engagement. Aucun paiement ne doit être demandé sans information préalable. Les fonctions de test peuvent être interrompues pour maintenance. Les droits impératifs du consommateur et les responsabilités prévues par la loi ne sont pas limités par ces conditions.
+
+6. Contenus, droits et clôture
+L’utilisateur conserve ses droits sur ses contenus et permet leur traitement pour fournir les fonctions demandées. Il respecte les droits des tiers. Un accès peut être limité en cas d’abus ou de risque de sécurité. Il peut demander la suppression de son compte et l’exercice de ses droits depuis l’espace confidentialité. Toute modification importante des conditions est portée à sa connaissance. Le droit français s’applique sous réserve des règles impératives applicables. Les réclamations peuvent être adressées au contact indiqué ci-dessus.
+
+POLITIQUE DE CONFIDENTIALITÉ — INFORMATION DE TEST
+Responsable déclaré : {publisher}. Contact : {contact}.
+
+1. Données et finalités
+Compte et sécurité : nom, adresse e-mail, mot de passe haché, vérifications et jetons nécessaires à l’accès et à la prévention des abus. Carnet : véhicules, kilométrage, entretiens, justificatifs et préférences, pour fournir les fonctions demandées. Rendez-vous : informations utiles transmises au professionnel concerné. Alertes facultatives : préférence enregistrée pour recevoir les rappels choisis. Les messages indispensables à la sécurité sont distincts. Localisation : si vous choisissez de l’utiliser, vos coordonnées sont envoyées pour rechercher des dépanneurs proches ; vous pouvez saisir une commune à la place. Pas de géolocalisation en arrière-plan dans cette fonction. Le contrôle anti-robot utilise Cloudflare Turnstile ; des informations techniques nécessaires à ce contrôle peuvent être traitées par ce prestataire.
+
+2. Accès, stockage et conservation
+Les données métier sont conservées sur le service et consultées par le compte autorisé. Un jeton de connexion est stocké de manière sécurisée sur l’appareil ; sur le site, une session est utilisée. Les professionnels concernés et les prestataires nécessaires à l’hébergement, la messagerie et aux fonctions activées peuvent traiter les données utiles. L’accès doit rester limité aux personnes habilitées. Les données sont conservées pendant la fourniture du service et, lorsque nécessaire, pour les obligations légales et la sécurité. La politique détaillée de conservation et les garanties des sous-traitants doivent être validées avant l’ouverture commerciale.
+
+3. Droits et choix
+Vous pouvez demander l’accès, la rectification, l’effacement, la limitation, la portabilité et exercer votre opposition dans les conditions légales. Vous pouvez retirer les choix facultatifs à tout moment. Contactez le responsable ou utilisez l’espace confidentialité. Vous pouvez saisir la CNIL (www.cnil.fr). Les permissions de localisation et les alertes facultatives ne conditionnent pas la création du compte.
+
+Cette notice de test doit être complétée et validée avant utilisation commerciale, notamment sur l’identité juridique, les durées de conservation, les sous-traitants, les transferts et les conditions des offres.

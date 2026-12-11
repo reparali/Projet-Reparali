@@ -1,0 +1,23 @@
+{
+  "name": "Réparali — Mon garage numérique",
+  "short_name": "Réparali",
+  "start_url": "/reparali/espace",
+  "scope": "/reparali/",
+  "display": "standalone",
+  "background_color": "#080e17",
+  "theme_color": "#0a111c",
+  "icons": [
+    {
+      "src": "/reparali-assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/reparali-assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
